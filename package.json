@@ -61,7 +61,7 @@
     "braces": "^3.0.3",
     "micromatch": "^4.0.8",
     "glob": "^15.0.0",
-    "minimatch": "^11.0.10"
+    "minimatch": "^11.0.31"
   },
   "jest": {
     "collectCoverage": true,
