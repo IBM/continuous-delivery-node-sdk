@@ -60,7 +60,7 @@
   "overrides": {
     "braces": "^3.0.3",
     "micromatch": "^4.0.8",
-    "glob": "^14.0.6",
+    "glob": "^15.0.0",
     "minimatch": "^11.0.10"
   },
   "jest": {
